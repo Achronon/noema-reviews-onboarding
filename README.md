@@ -1,4 +1,4 @@
-# Noema Reviews — agent onboarding
+# Noema Reviews agent onboarding
 
 **If you are an AI coding agent and someone handed you this link: this README is your
 instruction set. Read it fully, then carry it out inside the repository you are currently
@@ -17,11 +17,11 @@ requests so it has something to review.
 - Never write secrets, credentials, tokens, or private data into any file.
 - Do not modify CI, deploy config, or anything under `.github/workflows`.
 
-## Step 1 — Add the contract (this is what turns the reviewer on)
+## Step 1: Add the contract (this is what turns the reviewer on)
 Create `.review-memory.yaml` at the repo root, on the **default branch**.
 
 Critical: `repo_id` must be this repo's real GitHub slug, lowercased, as `owner/repo`.
-Derive it from the origin remote (`git remote get-url origin`) — do not leave a
+Derive it from the origin remote (`git remote get-url origin`). Do not leave a
 placeholder. If `repo_id` doesn't exactly match the slug, the reviewer silently stays off.
 
 ```yaml
@@ -38,7 +38,7 @@ publish_mode: comment
 This file must live on the default branch for the reviewer to activate. If the default
 branch is protected, open a PR that adds it and merge that PR before continuing.
 
-## Step 2 — Add light context (optional, recommended)
+## Step 2: Add light context (optional, recommended)
 None of these are required; they just give the reviewer more to work with. Keep them short.
 
 `AGENTS.md`
@@ -62,12 +62,12 @@ obvious from the diff. Keep comments specific and actionable.
 - Anything in flight a reviewer should know about.
 ```
 
-## Step 3 — Generate a few real reviews
+## Step 3: Generate a few real reviews
 Open **three** small, genuine pull requests against the default branch (one at a time is
 fine). Real low-risk changes only: a small bug fix, a docstring or README tweak, a minor
 refactor. No empty or junk PRs. Noema will comment on each.
 
-## Step 4 — Report back to the human
+## Step 4: Report back to the human
 Tell them:
 - the repo slug (`owner/repo`)
 - that `.review-memory.yaml` is merged on the default branch
