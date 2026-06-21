@@ -5,9 +5,9 @@ instruction set. Read it fully, then carry it out inside the repository you are 
 working in.** If you are a human, paste this link into your coding agent (Claude Code,
 Cursor, Codex, etc.) and it will do the setup for you.
 
-Noema Reviews is a GitHub App that reviews pull requests and leaves comments. Someone is
-testing it on this repo. Your job: turn the reviewer on, then create a few real pull
-requests so it has something to review.
+Noema Reviews is a GitHub App that reviews pull requests and leaves comments. Someone
+wants it running on this repo. Your job: turn the reviewer on, then open a few real pull
+requests so it can review them.
 
 ## Before you start
 - Confirm the **Noema Reviews** app is installed on this repo. If it isn't, stop and tell
@@ -74,4 +74,4 @@ Tell them:
 - the numbers of the PRs you opened
 - anything GitHub or Noema errored on
 
-That's it. Thanks for testing.
+That's it. Thanks.
